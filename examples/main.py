@@ -2,6 +2,9 @@
 
 """An example using the basics of the Fixpoint SDK."""
 
+import utils.http_session
+import utils.transport
+import utils.session
 from fixpoint_sdk import FixpointClient, ThumbsReaction
 
 
